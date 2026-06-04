@@ -1,5 +1,5 @@
 import { useRoute, Link } from "wouter";
-import { useGetReservation } from "@workspace/api-client-react";
+import { useGetReservation } from "@/lib/api-client";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { CheckCircle, Clock, XCircle, Truck, Calendar, MapPin, CreditCard, ChevronRight } from "lucide-react";

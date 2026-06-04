@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useListCars } from "@workspace/api-client-react";
+import { useListCars } from "@/lib/api-client";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";

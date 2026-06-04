@@ -1,4 +1,4 @@
-import { useListFeaturedCars, useGetCarStats } from "@workspace/api-client-react";
+import { useListFeaturedCars, useGetCarStats } from "@/lib/api-client";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";

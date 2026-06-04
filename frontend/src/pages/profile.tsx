@@ -1,5 +1,5 @@
 import { useFirebaseAuth } from "@/hooks/useFirebaseAuth";
-import { useListReservations } from "@workspace/api-client-react";
+import { useListReservations } from "@/lib/api-client";
 import { useLocation, Link } from "wouter";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";

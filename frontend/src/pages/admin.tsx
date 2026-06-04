@@ -3,10 +3,10 @@ import { useFirebaseAuth } from "@/hooks/useFirebaseAuth";
 import { useLocation } from "wouter";
 import { 
   useListCars, useCreateCar, useDeleteCar, useUpdateCar,
-  useListReservations, useUpdateReservationStatus, useGetReservationStats 
-} from "@workspace/api-client-react";
+  useListReservations, useUpdateReservationStatus, useGetReservationStats,
+  getListCarsQueryKey, getListReservationsQueryKey, getGetReservationStatsQueryKey
+} from "@/lib/api-client";
 import { useQueryClient } from "@tanstack/react-query";
-import { getListCarsQueryKey, getListReservationsQueryKey, getGetReservationStatsQueryKey } from "@workspace/api-client-react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
